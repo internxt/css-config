@@ -34,8 +34,11 @@ See [`src/index.ts`](src/index.ts) for the full list of available values.
 ## Development
 
 ```bash
-npm install   # install dependencies
-npm run build # compile TypeScript (src/) to JavaScript (dist/)
+cp .npmrc.template .npmrc # install @internxt packages from npm
+npm install              # install dependencies
+npm run build            # compile TypeScript (src/) to JavaScript (dist/)
+npm run lint             # lint with ESLint (npm run lint:fix to fix)
+npm run format           # check formatting with Prettier (npm run format:fix to fix)
 ```
 
 The package is published from the contents of `dist/`, generated from `src/index.ts`.
