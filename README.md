@@ -8,6 +8,8 @@ Shared Tailwind CSS configuration for Internxt's frontend projects. It centraliz
 npm install @internxt/css-config
 ```
 
+`tailwindcss` is a peer dependency, so the project must have Tailwind CSS 3.1 or later (3.x or 4.x) installed.
+
 ## Usage
 
 Import the default configuration in your `tailwind.config.ts` and merge it with your project's own configuration:
