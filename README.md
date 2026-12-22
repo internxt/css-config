@@ -41,6 +41,8 @@ npm run lint             # lint with ESLint (npm run lint:fix to fix)
 npm run format           # check formatting with Prettier (npm run format:fix to fix)
 ```
 
+A pre-commit hook runs ESLint and Prettier on the staged files, fixing what it can, and blocks the commit if an error remains.
+
 The package is published from the contents of `dist/`, generated from `src/index.ts`.
 
 ## Publishing
