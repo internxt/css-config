@@ -1,7 +1,10 @@
 {
   "name": "@internxt/css-config",
-  "version": "1.2.0",
-  "repository": "https://github.com/internxt/css-config.git",
+  "version": "1.2.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/internxt/css-config.git"
+  },
   "license": "MIT",
   "files": [
     "dist"
@@ -9,13 +12,34 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "npm run lint -- --fix",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write",
+    "prepare": "husky"
   },
-  "dependencies": {
-    "tailwindcss": "^4.3.2"
+  "peerDependencies": {
+    "tailwindcss": "^3.1.0 || ^4.0.0"
   },
   "devDependencies": {
+    "@internxt/eslint-config-internxt": "^2.1.3",
+    "@internxt/prettier-config": "^2.0.1",
+    "eslint": "^10.17.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
-  "type": "module"
+  "type": "module",
+  "lint-staged": {
+    "*.{js,mjs,ts}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  }
 }

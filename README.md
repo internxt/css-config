@@ -8,6 +8,8 @@ Shared Tailwind CSS configuration for Internxt's frontend projects. It centraliz
 npm install @internxt/css-config
 ```
 
+`tailwindcss` is a peer dependency, so the project must have Tailwind CSS 3.1 or later (3.x or 4.x) installed.
+
 ## Usage
 
 Import the default configuration in your `tailwind.config.ts` and merge it with your project's own configuration:
@@ -34,9 +36,14 @@ See [`src/index.ts`](src/index.ts) for the full list of available values.
 ## Development
 
 ```bash
-npm install   # install dependencies
-npm run build # compile TypeScript (src/) to JavaScript (dist/)
+cp .npmrc.template .npmrc # install @internxt packages from npm
+npm install              # install dependencies
+npm run build            # compile TypeScript (src/) to JavaScript (dist/)
+npm run lint             # lint with ESLint (npm run lint:fix to fix)
+npm run format           # check formatting with Prettier (npm run format:fix to fix)
 ```
+
+A pre-commit hook runs ESLint and Prettier on the staged files, fixing what it can, and blocks the commit if an error remains.
 
 The package is published from the contents of `dist/`, generated from `src/index.ts`.
 
