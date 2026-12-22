@@ -59,7 +59,7 @@ const config: Config = {
       'red-dark': 'rgb(var(--color-red-dark) / <alpha-value>)',
       orange: 'rgb(var(--color-orange) / <alpha-value>)',
       'orange-dark': 'rgb(var(--color-orange-dark) / <alpha-value>)',
-      'orange-60':'rgb(var(--color-orange-60) / <alpha-value>)',
+      'orange-60': 'rgb(var(--color-orange-60) / <alpha-value>)',
       yellow: 'rgb(var(--color-yellow) / <alpha-value>)',
       'yellow-60': 'rgb(var(--color-yellow-60) / <alpha-value>)',
       'yellow-dark': 'rgb(var(--color-yellow-dark) / <alpha-value>)',
@@ -86,10 +86,7 @@ const config: Config = {
     extend: {
       dropShadow: {
         soft: '0 6px 12px rgba(0, 0, 0, 0.04)',
-        tooltip: [
-          '0px 12px 24px rgba(0,0,0,0.12)',
-          '0px 0px 1px rgba(0,0,0,0.16)',
-        ],
+        tooltip: ['0px 12px 24px rgba(0,0,0,0.12)', '0px 0px 1px rgba(0,0,0,0.16)'],
       },
       zIndex: {
         1: '1',
