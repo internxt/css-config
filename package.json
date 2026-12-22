@@ -1,7 +1,10 @@
 {
   "name": "@internxt/css-config",
   "version": "1.2.0",
-  "repository": "https://github.com/internxt/css-config.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/internxt/css-config.git"
+  },
   "license": "MIT",
   "files": [
     "dist"
